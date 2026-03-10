@@ -1,1 +1,1 @@
-content from branch A
+combined content from A and B
